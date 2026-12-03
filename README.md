@@ -1,4 +1,4 @@
-# Herman Technical Solutions website
+# Repstr website
 
 Static site, published with GitHub Pages. Open index.html.
 

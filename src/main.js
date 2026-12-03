@@ -340,7 +340,7 @@ form.addEventListener("submit", async (ev) => {
     const r = await fetch(FORM_ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({ ...data, _subject: "HTS website lead: " + data.name, _template: "table", _captcha: "false" }),
+      body: JSON.stringify({ ...data, _subject: "Repstr website lead: " + data.name, _template: "table", _captcha: "false" }),
     });
     const res = await r.json().catch(() => ({}));
     if (!r.ok || String(res.success) !== "true") throw new Error(res.message || "not delivered");
